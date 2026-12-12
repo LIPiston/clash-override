@@ -124,6 +124,8 @@ sha256sum openclash/lipiston-side-router openclash/lipiston-side-router-v4v6
 
 `ruleset/lipiston.yaml` 用于游戏与校园 App 相关域名直连，当前包含：
 
+Minecraft 登录认证另由 `global_script.js` 的「微软服务」策略组代理，涵盖 Microsoft OAuth、Xbox/XSTS、Minecraft Services 与 Mojang session 域名；
+
 - `tecostudio`、`vitasub` 关键词；
 - `mc.windmilltown.net`、`lvss.xyz`、`ai.lipiston.eu.org`、`hyacinthwiki.com`；
 - UU 远程 / GameViewer 相关的网易域名（`nrd.nie.163.com`、`webapp.163.com`、`gdl.netease.com`、`fp.ps.netease.com`）；

@@ -100,6 +100,25 @@ assert.ok(
     generatedRules.indexOf(bingNetRule) < generatedRules.indexOf(aiRule),
     'Bing.net should be evaluated before the AI rule set',
 )
+
+// Minecraft 登录认证要经 Microsoft OAuth、Xbox/XSTS 与 Mojang/Minecraft API。
+const minecraftLoginDomains = [
+    'login.live.com',
+    'login.microsoftonline.com',
+    'user.auth.xboxlive.com',
+    'xsts.auth.xboxlive.com',
+    'minecraftservices.com',
+    'mojang.com',
+]
+for (const domain of minecraftLoginDomains) {
+    const rule = `DOMAIN-SUFFIX,${domain},微软服务`
+    assert.ok(generatedRules.includes(rule), `${domain} should use the 微软服务 proxy group`)
+    assert.ok(
+        generatedRules.indexOf(rule) < generatedRules.indexOf('GEOSITE,microsoft,微软服务'),
+        `${domain} should be matched before the Microsoft geosite fallback`,
+    )
+}
+
 assert.ok(
     generatedRules.includes('DOMAIN-KEYWORD,tailscale,DIRECT'),
     'Tailscale domains should bypass the proxy',

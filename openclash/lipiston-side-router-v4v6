@@ -1082,6 +1082,12 @@ rule-providers:
 rules!:
   - DOMAIN-SUFFIX,bing.com,微软服务
   - DOMAIN-SUFFIX,bing.net,微软服务
+  - DOMAIN-SUFFIX,login.live.com,微软服务
+  - DOMAIN-SUFFIX,login.microsoftonline.com,微软服务
+  - DOMAIN-SUFFIX,user.auth.xboxlive.com,微软服务
+  - DOMAIN-SUFFIX,xsts.auth.xboxlive.com,微软服务
+  - DOMAIN-SUFFIX,minecraftservices.com,微软服务
+  - DOMAIN-SUFFIX,mojang.com,微软服务
   - DOMAIN-SUFFIX,warframe.com,DIRECT
   - DOMAIN-SUFFIX,prlrr.com,DIRECT
   - DOMAIN-SUFFIX,g5air.com,DIRECT

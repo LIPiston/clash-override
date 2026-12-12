@@ -504,7 +504,8 @@ const defaultCustomRules = {
     // Bing 优先于 AI 规则集，走微软服务策略组
     microsoftSites: {
         target: '微软服务',
-        domainSuffix: ['bing.com', 'bing.net'],
+        // Minecraft 登录链路（Microsoft OAuth、Xbox/XSTS、Minecraft Services 与 Mojang session）
+        domainSuffix: ['bing.com', 'bing.net', 'login.live.com', 'login.microsoftonline.com', 'user.auth.xboxlive.com', 'xsts.auth.xboxlive.com', 'minecraftservices.com', 'mojang.com'],
         domainKeyword: [],
         domain: [],
         ruleSets: [],
